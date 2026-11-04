@@ -14,6 +14,7 @@ class SettingsActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_settings)
+        applySystemBarInsets(findViewById(R.id.rootLayout), findViewById(R.id.headerBar))
 
         bindProfile()
         setupRiwayat()

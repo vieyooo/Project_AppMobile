@@ -33,6 +33,7 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
+        applySystemBarInsets(findViewById(R.id.rootLayout), findViewById(R.id.headerBar))
 
         // Tema aplikasi NoActionBar, jadi Toolbar di layout dijadikan ActionBar
         // supaya onCreateOptionsMenu() bisa menampilkan titik tiga.

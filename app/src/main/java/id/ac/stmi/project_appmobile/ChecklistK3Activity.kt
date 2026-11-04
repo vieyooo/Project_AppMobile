@@ -29,6 +29,7 @@ class ChecklistK3Activity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_checklist_k3)
+        applySystemBarInsets(findViewById(R.id.rootLayout), findViewById(R.id.headerBar))
 
         cardStatus = findViewById(R.id.cardStatus)
         tvStatus = findViewById(R.id.tvStatus)

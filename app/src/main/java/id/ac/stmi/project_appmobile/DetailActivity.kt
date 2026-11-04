@@ -39,6 +39,7 @@ class DetailActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_detail)
+        applySystemBarInsets(findViewById(R.id.rootLayout), findViewById(R.id.headerBar))
 
         // Ambil data yang dikirim MainActivity
         namaUnit = intent.getStringExtra(MainActivity.EXTRA_NAMA) ?: "-"

@@ -14,6 +14,7 @@ class DetailOperatorActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityDetailOperatorBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        applySystemBarInsets(binding.rootLayout, binding.headerBar)
 
         @Suppress("DEPRECATION")
         val op = intent.getSerializableExtra(EXTRA_OPERATOR) as? Operator

@@ -71,6 +71,7 @@ class OperatorActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityOperatorBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        applySystemBarInsets(binding.rootLayout, binding.headerBar)
 
         // Data dari halaman Detail Alat (kosong kalau dibuka dari menu bawah)
         namaUnit = intent.getStringExtra(DetailActivity.EXTRA_NAMA_UNIT)

@@ -94,6 +94,7 @@ class TrackingActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_tracking)
+        applySystemBarInsets(findViewById(R.id.rootLayout), findViewById(R.id.headerBar))
 
         stepContainer = findViewById(R.id.stepContainer)
         tvStatusChip = findViewById(R.id.tvStatusChip)

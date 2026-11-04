@@ -28,6 +28,7 @@ class LoginActivity : AppCompatActivity() {
         }
 
         setContentView(R.layout.activity_login)
+        applySystemBarInsets(findViewById(R.id.loginRoot))
 
         tilName = findViewById(R.id.tilName)
         tilPhone = findViewById(R.id.tilPhone)
