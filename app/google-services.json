@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "833734535731",
+    "project_id": "titanrent-b322d",
+    "storage_bucket": "titanrent-b322d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:833734535731:android:ae39254b06024de36ad146",
+        "android_client_info": {
+          "package_name": "id.ac.stmi.project_appmobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "833734535731-52onil36ln3r1u3jt4v5sq7aqe7c9url.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "id.ac.stmi.project_appmobile",
+            "certificate_hash": "510120c522375910edf3a931d7108fee9d3a225e"
+          }
+        },
+        {
+          "client_id": "833734535731-i2p4te2go49586bs0js2lbvk0np2ru0v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANOtd4vMpnsNEi-oT4HracGmSU_31smuU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "833734535731-i2p4te2go49586bs0js2lbvk0np2ru0v.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

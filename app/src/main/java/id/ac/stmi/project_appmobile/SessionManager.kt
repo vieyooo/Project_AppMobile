@@ -3,6 +3,14 @@ package id.ac.stmi.project_appmobile
 import android.app.Activity
 import android.content.Context
 import android.content.Intent
+import androidx.credentials.ClearCredentialStateRequest
+import androidx.credentials.CredentialManager
+import androidx.credentials.exceptions.ClearCredentialException
+import com.google.firebase.Firebase
+import com.google.firebase.auth.auth
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
 
 
 object SessionManager {
@@ -22,6 +30,17 @@ object SessionManager {
      * di LoginActivity tidak akan membawa user kembali ke halaman katalog.
      */
     fun logout(activity: Activity) {
+        Firebase.auth.signOut()
+
+        // Lupakan akun Google yang dipilih, supaya login berikutnya bisa ganti akun
+        val credentialManager = CredentialManager.create(activity.applicationContext)
+        CoroutineScope(Dispatchers.Main).launch {
+            try {
+                credentialManager.clearCredentialState(ClearCredentialStateRequest())
+            } catch (e: ClearCredentialException) {
+                android.util.Log.e("SESSION", "Gagal membersihkan kredensial", e)
+            }
+        }
         prefs(activity).edit().clear().apply()
 
         val intent = Intent(activity, LoginActivity::class.java).apply {
